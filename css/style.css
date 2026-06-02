@@ -1,0 +1,198 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    line-height: 1.7;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+section{
+    padding: 80px 10%;
+}
+
+h2{
+    color: #398423;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+p{
+    margin-bottom: 20px;
+}
+
+
+
+#hero{
+    background-color: #398423;
+    color: white;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px 10%;
+}
+
+.hero-content{
+    text-align: center;
+    max-width: 1000px;
+}
+
+.hero-content h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.hero-media img{
+    max-width: 700px;
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+
+
+#problematica{
+    background-color: #FFFFFF;
+}
+
+
+
+#justificacion{
+    background-color: #FFF8DA;
+}
+
+
+
+#proceso{
+    background-color: #FFFFFF;
+}
+
+.etapas{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.etapas article{
+    background-color: #FFF8DA;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+}
+
+.etapas h3{
+    color: #334D2B;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.foto-proceso img{
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+
+#resultados{
+    background-color: #FFF8DA;
+}
+
+.video-container{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.video-container video{
+    width: 100%;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+
+
+#creditos{
+    background-color: #334D2B;
+    color: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+#creditos h2,
+#creditos h3{
+    color: white;
+}
+
+#creditos ul{
+    list-style: none;
+    margin: 25px 0;
+}
+
+#creditos li{
+    margin-bottom: 10px;
+}
+
+.logos{
+    margin-top: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.logos img{
+    max-width: 140px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+
+@media (max-width: 768px){
+
+    .hero-content h1{
+        font-size: 2.5rem;
+    }
+
+    .hero-content p{
+        font-size: 1rem;
+    }
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    section{
+        padding: 60px 8%;
+    }
+
+    .etapas article{
+        width: 100%;
+    }
+}
